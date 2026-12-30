@@ -1,0 +1,8 @@
+# Private local input and generated flash images
+*.bin
+*.img
+*.elf
+rollback/
+native/
+__pycache__/
+*.pyc
