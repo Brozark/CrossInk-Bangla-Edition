@@ -1,0 +1,17 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {runInNewContext} from 'node:vm';
+import {webcrypto} from 'node:crypto';
+const html=readFileSync(new URL('../Patch-Firmware.html',import.meta.url),'utf8');
+const script=html.split('<script>')[1].split('const file=document.')[0];
+const {patchApp,PAYLOAD}=runInNewContext(script+'\n;({patchApp,PAYLOAD});',{crypto:webcrypto,atob,Uint8Array,DataView});
+const base=readFileSync(process.argv[2]);const reference=readFileSync(process.argv[3]);
+const patched=Buffer.from(await patchApp(base,PAYLOAD));assert.deepEqual(patched,reference);
+console.log('PASS: exact 6,268,192-byte firmware output matches original hardware-tested artifact.');
+await assert.rejects(patchApp(base.subarray(0,-1),PAYLOAD),/Wrong size/);
+const modified=Buffer.from(base);modified[500]^=1;
+await assert.rejects(patchApp(modified,PAYLOAD),/Wrong SHA-256/);
+const bad={...PAYLOAD,addon:PAYLOAD.addon.replace(/^./,PAYLOAD.addon[0]==='A'?'B':'A')};
+await assert.rejects(patchApp(base,bad),/Final SHA-256 mismatch/);
+console.log('PASS: truncated input, changed original byte, and corrupted payload rejected.');
+if(process.argv[4])writeFileSync(process.argv[4],patched);

@@ -1,0 +1,15 @@
+C3 app 6202304 bytes, 7 segments, spare 351296 SHA256 77b2e517b656a8394d04cb44de70e3c4616b98e2cc3472da61776637199357bd
+C3 app 6268192 bytes, 8 segments, spare 285408 SHA256 37620c84557b550c0ab76a6b6636f838878dce6674c3a996324c854619cf5ebe
+12 REG 23372 0xf8c6dfed layout identical
+12 BOLD 23444 0xf7a7fea7 layout identical
+14 REG 23372 0xf8c6dfed layout identical
+14 BOLD 23444 0xf7a7fea7 layout identical
+16 REG 23372 0xf8c6dfed layout identical
+16 BOLD 23444 0xf7a7fea7 layout identical
+size12-page ref12-page PNG identical 2c22fd3c41ddc06501a0d0e14870f7fb3a1ca6cb6d4b09b24d71331f3056bed2
+try2-page full-page PNG identical b32adf6e950556c68aba2e573a42e78d89bc714f10964c8a81fff1565bad9616
+big2-page full-page PNG identical b32adf6e950556c68aba2e573a42e78d89bc714f10964c8a81fff1565bad9616
+ota-otapage full-page PNG identical b32adf6e950556c68aba2e573a42e78d89bc714f10964c8a81fff1565bad9616
+size16-page ref16-page PNG identical 048f82b892e864be79157d15383f83cdb68fcb199602eae7a5189b5b086d6849
+size16-second ref16-second PNG identical 37280dbd6c5cf36c56d8fc0e467d0ea0603860b694d462f97d290daab8173461
+Two SD updates completed in the recorded log

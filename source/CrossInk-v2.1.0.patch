@@ -1,0 +1,27 @@
+--- a/lib/EpdFont/FlashBlobCache.cpp
++++ b/lib/EpdFont/FlashBlobCache.cpp
+@@ -96,6 +96,13 @@
+ namespace FlashBlobCache {
+ namespace {
+ 
++#if CROSSINK_SHAPING_FLASH_CACHE
++// Generated from AksharBengali under the Noto OFL using generate.py.
++// Static mapped read-only data. No dynamic mapping is registered, so
++// release() simply finds no handle for these two permanent pointers.
++#include "BanglaLayouts.inc"
++#endif
++
+ constexpr uint32_t kMagic = 0x32465043;  // "CPF2": 128 KB slots (a "CPFB" directory had 64 KB slots)
+ constexpr uint32_t kSlotSize = MAX_BLOB_BYTES;
+ constexpr uint32_t kSlots = 8;  // at most this many slots; the directory always has this many entries
+@@ -203,6 +210,10 @@
+ }  // namespace
+ 
+ const uint8_t* acquire(const uint32_t key, const uint32_t length, const Reader read, void* ctx) {
++#if CROSSINK_SHAPING_FLASH_CACHE
++  if (key == 0xf8c6dfedu && length == sizeof(kBanglaREG)) return kBanglaREG;
++  if (key == 0xf7a7fea7u && length == sizeof(kBanglaBOLD)) return kBanglaBOLD;
++#endif
+   if (!canHold(key, length)) return nullptr;
+ 
+   DirEntry dir[kSlots];

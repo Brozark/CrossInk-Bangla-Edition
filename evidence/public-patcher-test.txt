@@ -1,0 +1,4 @@
+PASS: exact 6,268,192-byte firmware output matches original hardware-tested artifact.
+PASS: truncated input, changed original byte, and corrupted payload rejected.
+PASS: prebuilt Python fallback produced the exact same firmware bytes.
+Chromium UI smoke test could not launch in this environment because the browser executable was unavailable; only algorithm and fallback verified.

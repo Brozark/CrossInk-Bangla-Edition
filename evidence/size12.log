@@ -1,0 +1,64 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1010
+load:0x403cbf10,len:0x9f4
+load:0x403ce710,len:0x2ea4
+entry 0x403cbf10
+[3] [INF] [BOOT] Reset diagnostic: reset=1(POWERON) sleepWake=0(UNDEFINED)
+[3] [INF] [HW] Using cached device type: X3
+[114] [INF] [HW] EPD probe: ver=FF FF FF 00 00 flg=00 verdict=0
+[400] [INF] [GYR] SDK IMU initialized
+[401] [INF] [CLK] SDK RTC found[   401][E][Preferences.cpp:47] begin(): nvs_open failed: NOT_FOUND
+[   401][E][Preferences.cpp:47] begin(): nvs_open failed: NOT_FOUND
+[402] [INF] [MAIN] Hardware detect: X3
+[402] [INF] [BOOT] Post-GPIO diagnostic: device=X3 usb=0 silentReboot=0 silentTarget=0
+[402] [INF] [BOOT] Wake route: PowerButton
+[411] [SD] SD card detected
+[508] [INF] [SD] Installed RTC-backed SD timestamp callback
+[511] [INF] [LANG] spiffs offset=0xc90000 size=0x100000
+[511] [INF] [HYPH] Mapped 0 packs (0 bytes)
+[511] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[511] [INF] [MEM] Boot: heap free=204048 total=249128 min=195676 maxAlloc=114676
+[651]   Wait complete:  X3_PON (2 ms)
+[653]   Wait complete:  X3_DRF (2 ms)
+[860]   Wait complete:  X3_DRF (1 ms)
+[863] [INF] [INPUT] Button capture started: 2048-byte stack, 64 buffered frames
+[871] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[872] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[895]   Wait complete:  X3_DRF (1 ms)
+[899]   Wait complete:  X3_DRF (1 ms)
+[906]   Wait complete:  X3_DRF (1 ms)
+[984]   Wait complete:  X3_DRF (1 ms)
+[8142]   Wait complete:  X3_DRF (2 ms)
+[8896]   Wait complete:  X3_DRF (1 ms)
+[9939]   Wait complete:  X3_DRF (2 ms)
+[10003] [INF] [MEM] Periodic: heap free=121000 total=249128 min=115160 maxAlloc=110580
+[10850] [ERS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/reader_settings.bin
+[10856]   Wait complete:  X3_DRF (1 ms)
+[10859] [INF] [CPRO] open: free=127624 max_block=114676
+[10860] [BMC] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/book.bin
+[10893] [INF] [EPS] reader enter: internal free=124188 max=114676; psram free=0 max=0 total=0
+[10904] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v10_crossink-000000000000.bin
+[10907] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v9_crossink-000000000000.bin
+[10911] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v8_crossink-000000000000.bin
+[10915] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v7_crossink-000000000000.bin
+[10919] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v6_crossink-000000000000.bin
+[10923] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v5_crossink-000000000000.bin
+[10927] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v4_crossink-000000000000.bin
+[10930] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_crossink-000000000000.bin
+[10933] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[10934] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[10960] [SCT] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/layout/0/0.bin
+[10961] [INF] [EPS] section build start: internal free=123080 max=114676; psram free=0 max=0 total=0
+[11237]   Wait complete:  X3_DRF (2 ms)
+[11441]   Wait complete:  X3_DRF (1 ms)
+[11450]   Wait complete:  X3_DRF (1 ms)
+[11454]   Wait complete:  X3_DRF (1 ms)
+[11454] [INF] [EPS] Grayscale strip scratch: bytes=7920 pool=default
+[11573]   Wait complete:  X3_DRF (2 ms)
+[11594] [INF] [OPEN] Flushed deferred EPUB recents
+[20077] [INF] [MEM] Periodic: heap free=86972 total=249128 min=66192 maxAlloc=61428
+[20929]   Wait complete:  X3_DRF (1 ms)

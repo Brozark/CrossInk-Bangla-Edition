@@ -1,0 +1,65 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1010
+load:0x403cbf10,len:0x9f4
+load:0x403ce710,len:0x2ea4
+entry 0x403cbf10
+[3] [INF] [BOOT] Reset diagnostic: reset=1(POWERON) sleepWake=0(UNDEFINED)
+[3] [INF] [HW] Using cached device type: X3
+[114] [INF] [HW] EPD probe: ver=FF FF FF 00 00 flg=00 verdict=0
+[400] [INF] [GYR] SDK IMU initialized
+[401] [INF] [CLK] SDK RTC found[   401][E][Preferences.cpp:47] begin(): nvs_open failed: NOT_FOUND
+[   401][E][Preferences.cpp:47] begin(): nvs_open failed: NOT_FOUND
+[402] [INF] [MAIN] Hardware detect: X3
+[402] [INF] [BOOT] Post-GPIO diagnostic: device=X3 usb=0 silentReboot=0 silentTarget=0
+[402] [INF] [BOOT] Wake route: PowerButton
+[411] [SD] SD card detected
+[507] [INF] [SD] Installed RTC-backed SD timestamp callback
+[510] [INF] [LANG] spiffs offset=0xc90000 size=0x360000
+[510] [INF] [HYPH] Mapped 0 packs (0 bytes)
+[511] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[511] [INF] [MEM] Boot: heap free=204048 total=249128 min=195676 maxAlloc=114676
+[618]   Wait complete:  X3_PON (1 ms)
+[620]   Wait complete:  X3_DRF (2 ms)
+[827]   Wait complete:  X3_DRF (1 ms)
+[830] [INF] [INPUT] Button capture started: 2048-byte stack, 64 buffered frames
+[838] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[839] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[862]   Wait complete:  X3_DRF (1 ms)
+[866]   Wait complete:  X3_DRF (1 ms)
+[873]   Wait complete:  X3_DRF (1 ms)
+[952]   Wait complete:  X3_DRF (2 ms)
+[9555]   Wait complete:  X3_DRF (1 ms)
+[10007] [INF] [MEM] Periodic: heap free=127188 total=249128 min=120048 maxAlloc=114676
+[10722]   Wait complete:  X3_DRF (1 ms)
+[11909]   Wait complete:  X3_DRF (2 ms)
+[13122] [ERS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/reader_settings.bin
+[13128]   Wait complete:  X3_DRF (1 ms)
+[13131] [INF] [CPRO] open: free=127596 max_block=114676
+[13132] [BMC] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/book.bin
+[13165] [INF] [EPS] reader enter: internal free=124156 max=114676; psram free=0 max=0 total=0
+[13176] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v10_crossink-000000000000.bin
+[13179] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v9_crossink-000000000000.bin
+[13183] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v8_crossink-000000000000.bin
+[13187] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v7_crossink-000000000000.bin
+[13191] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v6_crossink-000000000000.bin
+[13195] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v5_crossink-000000000000.bin
+[13199] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v4_crossink-000000000000.bin
+[13202] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_crossink-000000000000.bin
+[13205] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[13206] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[13232] [SCT] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/layout/0/0.bin
+[13233] [INF] [EPS] section build start: internal free=123048 max=114676; psram free=0 max=0 total=0
+[13282] [INF] [LANG] spiffs offset=0xc90000 size=0x360000
+[13544]   Wait complete:  X3_DRF (1 ms)
+[13748]   Wait complete:  X3_DRF (1 ms)
+[13756]   Wait complete:  X3_DRF (1 ms)
+[13760]   Wait complete:  X3_DRF (1 ms)
+[13760] [INF] [EPS] Grayscale strip scratch: bytes=7920 pool=default
+[13878]   Wait complete:  X3_DRF (2 ms)
+[13892] [INF] [OPEN] Flushed deferred EPUB recents
+[20037] [INF] [MEM] Periodic: heap free=86884 total=249128 min=66120 maxAlloc=61428
+[26122]   Wait complete:  X3_DRF (1 ms)

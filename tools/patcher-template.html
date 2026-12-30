@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>CrossInk 2.1.0 Bangla | Offline patcher</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.55 system-ui,sans-serif}body{max-width:740px;margin:5vh auto;padding:24px}h1{line-height:1.1;font-size:2.1rem}section{padding:24px;border:1px solid #8887;border-radius:16px;margin:20px 0}button{font:inherit;padding:12px 18px;border:0;border-radius:8px;background:#166c53;color:white;cursor:pointer}button:disabled{opacity:.5;cursor:default}code{overflow-wrap:anywhere}input{max-width:100%;margin:12px 0;display:block}#status{white-space:pre-wrap;overflow-wrap:anywhere}small{opacity:.85}a{color:inherit}
+</style>
+<h1>CrossInk 2.1.0 Bangla Edition</h1>
+<p>Offline patch generator for the original Xteink X3 (ESP32-C3).</p>
+<section><h2>1. Choose the original app</h2><p>Get the exact X3/X4 v2.1.0 app from the <a href="https://github.com/uxjulia/CrossInk/releases/tag/v2.1.0" target="_blank" rel="noopener noreferrer">official release</a>. Keep it for rollback. No files are uploaded. This tool does not connect to your reader.</p><input id="file" type="file" accept=".bin" aria-label="Original CrossInk firmware"><button id="go" disabled>Create patched firmware</button><p id="status" role="status">Waiting for the original .bin file.</p><button id="save" hidden>Save firmware-Bangla.bin</button></section>
+<section><h2>2. Install with care</h2><p>Read START-HERE.md in the release ZIP. Use the included SD fonts and test EPUB. Emulated installation and rollback passed; the project author reports success on one physical X3. Other devices and recovery configurations remain unverified.</p><small>Expected output SHA-256<br><code>37620c84557b550c0ab76a6b6636f838878dce6674c3a996324c854619cf5ebe</code></small></section>
+<script>
+/* PATCH_CORE */
+/* PATCH_PAYLOAD */
+const file=document.getElementById('file'),go=document.getElementById('go'),status=document.getElementById('status'),save=document.getElementById('save');let result=null;
+file.addEventListener('change',()=>{result=null;save.hidden=true;go.disabled=!file.files.length;status.textContent=file.files.length?'Ready to verify '+file.files[0].name:'Waiting for a .bin';});
+go.addEventListener('click',async()=>{go.disabled=true;file.disabled=true;save.hidden=true;result=null;try{if(!globalThis.crypto?.subtle)throw Error('Use current Chrome or Edge to open this local HTML file.');status.textContent='Verifying and applying patch…';if(file.files[0].size!==6202304)throw Error('Wrong file size. Only the exact official original app is accepted.');result=await patchApp(new Uint8Array(await file.files[0].arrayBuffer()),PAYLOAD);status.textContent='Verified. Output is byte-for-byte identical to the previously tested firmware. Save it below.';save.hidden=false;}catch(e){status.textContent='Stopped: '+e.message;}finally{go.disabled=false;file.disabled=false;}});
+save.addEventListener('click',()=>{if(!result)return;const url=URL.createObjectURL(new Blob([result],{type:'application/octet-stream'}));const a=document.createElement('a');a.href=url;a.download='firmware-Bangla.bin';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);});
+</script></html>

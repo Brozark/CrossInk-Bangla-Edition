@@ -1,0 +1,12 @@
+patching file lib/EpdFont/FlashBlobCache.cpp
+PASS shaping flash coexistence (free)
+free passed
+PASS shaping flash coexistence (occupied)
+occupied passed
+PASS shaping flash coexistence (corrupt)
+corrupt passed
+PASS shaping flash coexistence (transient)
+transient passed
+PASS shaping flash coexistence (shrink)
+shrink passed
+100 alternating face lookups/releases and size mismatch checks passed

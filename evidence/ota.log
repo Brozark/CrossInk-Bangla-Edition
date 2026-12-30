@@ -1,0 +1,440 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1010
+load:0x403cbf10,len:0x9f4
+load:0x403ce710,len:0x2ea4
+entry 0x403cbf10
+[3] [INF] [BOOT] Reset diagnostic: reset=1(POWERON) sleepWake=0(UNDEFINED)
+[3] [INF] [HW] Using cached device type: X3
+[114] [INF] [HW] EPD probe: ver=FF FF FF 00 00 flg=00 verdict=0
+[400] [INF] [GYR] SDK IMU initialized
+[401] [INF] [CLK] SDK RTC found[   401][E][Preferences.cpp:47] begin(): nvs_open failed: NOT_FOUND
+[   401][E][Preferences.cpp:47] begin(): nvs_open failed: NOT_FOUND
+[402] [INF] [MAIN] Hardware detect: X3
+[402] [INF] [BOOT] Post-GPIO diagnostic: device=X3 usb=0 silentReboot=0 silentTarget=0
+[402] [INF] [BOOT] Wake route: PowerButton
+[411] [SD] SD card detected
+[509] [INF] [SD] Installed RTC-backed SD timestamp callback
+[511] [INF] [LANG] spiffs offset=0xc90000 size=0x100000
+[512] [INF] [HYPH] Mapped 0 packs (0 bytes)
+[512] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[512] [INF] [MEM] Boot: heap free=204048 total=249128 min=195676 maxAlloc=114676
+[673]   Wait complete:  X3_PON (2 ms)
+[675]   Wait complete:  X3_DRF (2 ms)
+[882]   Wait complete:  X3_DRF (1 ms)
+[885] [INF] [INPUT] Button capture started: 2048-byte stack, 64 buffered frames
+[894] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[895] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[918]   Wait complete:  X3_DRF (1 ms)
+[922]   Wait complete:  X3_DRF (1 ms)
+[929]   Wait complete:  X3_DRF (1 ms)
+[1006]   Wait complete:  X3_DRF (1 ms)
+[8879]   Wait complete:  X3_DRF (1 ms)
+[9895]   Wait complete:  X3_DRF (2 ms)
+[10000] [INF] [MEM] Periodic: heap free=120808 total=249128 min=116680 maxAlloc=114676
+[10662]   Wait complete:  X3_DRF (1 ms)
+[18883] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[18905]   Wait complete:  X3_DRF (2 ms)
+[19457]   Wait complete:  X3_DRF (2 ms)
+[20007] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[20118]   Wait complete:  X3_DRF (3 ms)
+[20811]   Wait complete:  X3_DRF (2 ms)
+[21371] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[21393]   Wait complete:  X3_DRF (2 ms)
+[22079]   Wait complete:  X3_DRF (1 ms)
+[30011] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[40026] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[50043] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[60059] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[70074] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[80089] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[90106] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[100121] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[110137] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[112772] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[112794]   Wait complete:  X3_DRF (2 ms)
+[113550]   Wait complete:  X3_DRF (2 ms)
+[114203]   Wait complete:  X3_DRF (3 ms)
+[120188] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[122016]   Wait complete:  X3_DRF (1 ms)
+[122603] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[122625]   Wait complete:  X3_DRF (2 ms)
+[123255]   Wait complete:  X3_DRF (1 ms)
+[123841] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[123863]   Wait complete:  X3_DRF (2 ms)
+[130223] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[136875]   Wait complete:  X3_DRF (2 ms)
+[137536]   Wait complete:  X3_DRF (3 ms)
+[138267]   Wait complete:  X3_DRF (1 ms)
+[138864]   Wait complete:  X3_DRF (3 ms)
+[139531]   Wait complete:  X3_DRF (2 ms)
+[140159] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[140181]   Wait complete:  X3_DRF (2 ms)
+[140231] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[140897]   Wait complete:  X3_DRF (1 ms)
+[149073]   Wait complete:  X3_DRF (1 ms)
+[149671]   Wait complete:  X3_DRF (1 ms)
+[150238] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[156581] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[156602]   Wait complete:  X3_DRF (1 ms)
+[157339]   Wait complete:  X3_DRF (2 ms)
+[158142]   Wait complete:  X3_DRF (3 ms)
+[158908]   Wait complete:  X3_DRF (1 ms)
+[159624]   Wait complete:  X3_DRF (1 ms)
+[160244] [INF] [MEM] Periodic: heap free=94164 total=249128 min=71744 maxAlloc=69620
+[160312]   Wait complete:  X3_DRF (1 ms)
+[161054] [INF] [FW] SdFirmwareUpdateActivity build=Dec 23 2026 16:58:36 recovery=0
+[161074]   Wait complete:  X3_DRF (2 ms)
+[169461]   Wait complete:  X3_DRF (2 ms)
+[170063]   Wait complete:  X3_DRF (1 ms)
+[170246] [INF] [MEM] Periodic: heap free=86144 total=249128 min=71744 maxAlloc=69620
+[170635]   Wait complete:  X3_DRF (1 ms)
+[172714]   Wait complete:  X3_DRF (1 ms)
+[180252] [INF] [MEM] Periodic: heap free=92432 total=249128 min=71744 maxAlloc=69620
+[180260]   Wait complete:  X3_DRF (1 ms)
+[180750]   Wait complete:  X3_DRF (1 ms)
+[180753] [INF] [FW] SD update: /firmware-Bangla.bin (6268192 bytes)
+[182813] [INF] [FLASH] open image size=6268192 dest=app1 @0x650000 partsize=6553600
+[182881]   Wait complete:  X3_DRF (1 ms)
+[182939]   Wait complete:  X3_DRF (1 ms)
+[182997]   Wait complete:  X3_DRF (1 ms)
+[183060]   Wait complete:  X3_DRF (2 ms)
+[183118]   Wait complete:  X3_DRF (1 ms)
+[183176]   Wait complete:  X3_DRF (1 ms)
+[183241]   Wait complete:  X3_DRF (2 ms)
+[183296]   Wait complete:  X3_DRF (1 ms)
+[183354]   Wait complete:  X3_DRF (1 ms)
+[183419]   Wait complete:  X3_DRF (2 ms)
+[183474]   Wait complete:  X3_DRF (1 ms)
+[183533]   Wait complete:  X3_DRF (1 ms)
+[183591]   Wait complete:  X3_DRF (1 ms)
+[183656]   Wait complete:  X3_DRF (2 ms)
+[183711]   Wait complete:  X3_DRF (1 ms)
+[183769]   Wait complete:  X3_DRF (1 ms)
+[183835]   Wait complete:  X3_DRF (2 ms)
+[183890]   Wait complete:  X3_DRF (1 ms)
+[183948]   Wait complete:  X3_DRF (1 ms)
+[184013]   Wait complete:  X3_DRF (2 ms)
+[184068]   Wait complete:  X3_DRF (1 ms)
+[184126]   Wait complete:  X3_DRF (1 ms)
+[184184]   Wait complete:  X3_DRF (1 ms)
+[184249]   Wait complete:  X3_DRF (1 ms)
+[184304]   Wait complete:  X3_DRF (1 ms)
+[184362]   Wait complete:  X3_DRF (1 ms)
+[184425]   Wait complete:  X3_DRF (2 ms)
+[184483]   Wait complete:  X3_DRF (1 ms)
+[184541]   Wait complete:  X3_DRF (1 ms)
+[184606]   Wait complete:  X3_DRF (1 ms)
+[184661]   Wait complete:  X3_DRF (1 ms)
+[184719]   Wait complete:  X3_DRF (1 ms)
+[184784]   Wait complete:  X3_DRF (1 ms)
+[184839]   Wait complete:  X3_DRF (1 ms)
+[184898]   Wait complete:  X3_DRF (1 ms)
+[184956]   Wait complete:  X3_DRF (1 ms)
+[185021]   Wait complete:  X3_DRF (1 ms)
+[185076]   Wait complete:  X3_DRF (1 ms)
+[185134]   Wait complete:  X3_DRF (1 ms)
+[185200]   Wait complete:  X3_DRF (1 ms)
+[185255]   Wait complete:  X3_DRF (1 ms)
+[185313]   Wait complete:  X3_DRF (1 ms)
+[185378]   Wait complete:  X3_DRF (1 ms)
+[185433]   Wait complete:  X3_DRF (1 ms)
+[185491]   Wait complete:  X3_DRF (1 ms)
+[185549]   Wait complete:  X3_DRF (1 ms)
+[185614]   Wait complete:  X3_DRF (1 ms)
+[185669]   Wait complete:  X3_DRF (1 ms)
+[185727]   Wait complete:  X3_DRF (1 ms)
+[185790]   Wait complete:  X3_DRF (2 ms)
+[185848]   Wait complete:  X3_DRF (1 ms)
+[185906]   Wait complete:  X3_DRF (1 ms)
+[185971]   Wait complete:  X3_DRF (1 ms)
+[186026]   Wait complete:  X3_DRF (1 ms)
+[186084]   Wait complete:  X3_DRF (1 ms)
+[186142]   Wait complete:  X3_DRF (1 ms)
+[186208]   Wait complete:  X3_DRF (1 ms)
+[186263]   Wait complete:  X3_DRF (1 ms)
+[186321]   Wait complete:  X3_DRF (1 ms)
+[186386]   Wait complete:  X3_DRF (1 ms)
+[186441]   Wait complete:  X3_DRF (1 ms)
+[186499]   Wait complete:  X3_DRF (1 ms)
+[186565]   Wait complete:  X3_DRF (1 ms)
+[186620]   Wait complete:  X3_DRF (1 ms)
+[186678]   Wait complete:  X3_DRF (1 ms)
+[186743]   Wait complete:  X3_DRF (1 ms)
+[186798]   Wait complete:  X3_DRF (1 ms)
+[186856]   Wait complete:  X3_DRF (1 ms)
+[186914]   Wait complete:  X3_DRF (1 ms)
+[186979]   Wait complete:  X3_DRF (1 ms)
+[187034]   Wait complete:  X3_DRF (1 ms)
+[187092]   Wait complete:  X3_DRF (1 ms)
+[187155]   Wait complete:  X3_DRF (2 ms)
+[187213]   Wait complete:  X3_DRF (1 ms)
+[187271]   Wait complete:  X3_DRF (1 ms)
+[187336]   Wait complete:  X3_DRF (1 ms)
+[187391]   Wait complete:  X3_DRF (1 ms)
+[187449]   Wait complete:  X3_DRF (1 ms)
+[187507]   Wait complete:  X3_DRF (1 ms)
+[187573]   Wait complete:  X3_DRF (1 ms)
+[187628]   Wait complete:  X3_DRF (1 ms)
+[187686]   Wait complete:  X3_DRF (1 ms)
+[187751]   Wait complete:  X3_DRF (1 ms)
+[187806]   Wait complete:  X3_DRF (1 ms)
+[187864]   Wait complete:  X3_DRF (1 ms)
+[187930]   Wait complete:  X3_DRF (1 ms)
+[187985]   Wait complete:  X3_DRF (1 ms)
+[188043]   Wait complete:  X3_DRF (1 ms)
+[188101]   Wait complete:  X3_DRF (1 ms)
+[188166]   Wait complete:  X3_DRF (1 ms)
+[188221]   Wait complete:  X3_DRF (1 ms)
+[188279]   Wait complete:  X3_DRF (1 ms)
+[188344]   Wait complete:  X3_DRF (1 ms)
+[188399]   Wait complete:  X3_DRF (1 ms)
+[188457]   Wait complete:  X3_DRF (1 ms)
+[188520]   Wait complete:  X3_DRF (2 ms)
+[188578]   Wait complete:  X3_DRF (1 ms)
+[188636]   Wait complete:  X3_DRF (1 ms)
+[188701]   Wait complete:  X3_DRF (1 ms)
+[188765]   Wait complete:  X3_DRF (2 ms)
+[189126] [INF] [BOOT] otadata: active slot=0 seq=1
+[189128] [INF] [BOOT] otadata: wrote slot=1 seq=2 crc=0x55f63774 -> app1
+[189128] [INF] [FW] SD firmware update complete, restarting
+[189149]   Wait complete:  X3_DRF (1 ms)
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1010
+load:0x403cbf10,len:0x9f4
+load:0x403ce710,len:0x2ea4
+entry 0x403cbf10
+[4] [INF] [BOOT] Reset diagnostic: reset=3(SW) sleepWake=0(UNDEFINED)
+[4] [INF] [HW] Using cached device type: X3
+[4] [INF] [HW] Using cached EPD controller: UC8253
+[5] [INF] [GYR] SDK IMU initialized
+[5] [INF] [CLK] SDK RTC found[6] [INF] [MAIN] Hardware detect: X3
+[6] [INF] [BOOT] Post-GPIO diagnostic: device=X3 usb=0 silentReboot=0 silentTarget=0
+[6] [INF] [BOOT] Wake route: Other
+[6] [INF] [BOOT] Other wake route: continuing boot
+[16] [SD] SD card detected
+[139] [INF] [SD] Installed RTC-backed SD timestamp callback
+[142] [INF] [LANG] spiffs offset=0xc90000 size=0x100000
+[143] [INF] [HYPH] Mapped 0 packs (0 bytes)
+[143] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[143] [INF] [MEM] Boot: heap free=204456 total=249128 min=185352 maxAlloc=114676
+[271]   Wait complete:  X3_PON (1 ms)
+[273]   Wait complete:  X3_DRF (2 ms)
+[480]   Wait complete:  X3_DRF (1 ms)
+[483] [INF] [INPUT] Button capture started: 2048-byte stack, 64 buffered frames
+[490] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[491] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[513]   Wait complete:  X3_DRF (1 ms)
+[517]   Wait complete:  X3_DRF (1 ms)
+[524]   Wait complete:  X3_DRF (1 ms)
+[8565]   Wait complete:  X3_DRF (1 ms)
+[9671]   Wait complete:  X3_DRF (2 ms)
+[10004] [INF] [MEM] Periodic: heap free=114612 total=249128 min=111588 maxAlloc=106484
+[10878] [ERS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/reader_settings.bin
+[10884]   Wait complete:  X3_DRF (1 ms)
+[10887] [INF] [CPRO] open: free=121196 max_block=114676
+[10889] [BMC] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/book.bin
+[10922] [INF] [EPS] reader enter: internal free=117768 max=114676; psram free=0 max=0 total=0
+[10932] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v10_crossink-000000000000.bin
+[10936] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v9_crossink-000000000000.bin
+[10940] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v8_crossink-000000000000.bin
+[10944] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v7_crossink-000000000000.bin
+[10948] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v6_crossink-000000000000.bin
+[10951] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v5_crossink-000000000000.bin
+[10955] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_v4_crossink-000000000000.bin
+[10959] [STATS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/stats_crossink-000000000000.bin
+[10961] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin
+[10963] [GSTATS] Failed to open file for reading: /.crosspoint/global_stats_crossink-000000000000.bin.bak
+[10988] [SCT] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/layout/0/0.bin
+[10990] [INF] [EPS] section build start: internal free=116660 max=110580; psram free=0 max=0 total=0
+[11274]   Wait complete:  X3_DRF (1 ms)
+[11478]   Wait complete:  X3_DRF (1 ms)
+[11486]   Wait complete:  X3_DRF (1 ms)
+[11490]   Wait complete:  X3_DRF (1 ms)
+[11490] [INF] [EPS] Grayscale strip scratch: bytes=7920 pool=default
+[11626]   Wait complete:  X3_DRF (1 ms)
+[11647] [INF] [OPEN] Flushed deferred EPUB recents
+[19011] [INF] [EPS] reader exit after caches: internal free=102448 max=63476; psram free=0 max=0 total=0
+[19083]   Wait complete:  X3_DRF (2 ms)
+[19593] [ERS] Failed to open file for reading: /.crosspoint/epub_9785718136085718121/reader_settings.bin
+[19593] [INF] [CPRO] open: free=120356 max_block=90100
+[19598] [INF] [EPS] reader enter: internal free=117068 max=90100; psram free=0 max=0 total=0
+[19714]   Wait complete:  X3_DRF (1 ms)
+[19918]   Wait complete:  X3_DRF (1 ms)
+[19927]   Wait complete:  X3_DRF (1 ms)
+[19931]   Wait complete:  X3_DRF (1 ms)
+[19931] [INF] [EPS] Grayscale strip scratch: bytes=7920 pool=default
+[20006] [INF] [MEM] Periodic: heap free=84956 total=249128 min=59936 maxAlloc=73716
+[20068]   Wait complete:  X3_DRF (1 ms)
+[20080] [INF] [OPEN] Flushed deferred EPUB recents
+[30044] [INF] [MEM] Periodic: heap free=95408 total=249128 min=59936 maxAlloc=73716
+[32868] [INF] [EPS] reader exit after caches: internal free=115144 max=90100; psram free=0 max=0 total=0
+[32920]   Wait complete:  X3_DRF (2 ms)
+[34013]   Wait complete:  X3_DRF (1 ms)
+[34618]   Wait complete:  X3_DRF (1 ms)
+[35923] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[35944]   Wait complete:  X3_DRF (1 ms)
+[36457]   Wait complete:  X3_DRF (2 ms)
+[36904]   Wait complete:  X3_DRF (1 ms)
+[37352]   Wait complete:  X3_DRF (1 ms)
+[37974]   Wait complete:  X3_DRF (1 ms)
+[38610]   Wait complete:  X3_DRF (1 ms)
+[39273] [INF] [FW] SdFirmwareUpdateActivity build=Dec 23 2026 16:58:36 recovery=0
+[39292]   Wait complete:  X3_DRF (2 ms)
+[40055] [INF] [MEM] Periodic: heap free=85080 total=249128 min=59936 maxAlloc=65524
+[40623]   Wait complete:  X3_DRF (1 ms)
+[41323]   Wait complete:  X3_DRF (1 ms)
+[42003]   Wait complete:  X3_DRF (1 ms)
+[42603]   Wait complete:  X3_DRF (1 ms)
+[44662]   Wait complete:  X3_DRF (2 ms)
+[50090] [INF] [MEM] Periodic: heap free=91508 total=249128 min=59936 maxAlloc=65524
+[60158] [INF] [MEM] Periodic: heap free=91508 total=249128 min=59936 maxAlloc=65524
+[70227] [INF] [MEM] Periodic: heap free=91508 total=249128 min=59936 maxAlloc=65524
+[72021]   Wait complete:  X3_DRF (1 ms)
+[72580]   Wait complete:  X3_DRF (1 ms)
+[72583] [INF] [FW] SD update: /firmware-x3-x4-v2.1.0.bin (6202304 bytes)
+[74622] [INF] [FLASH] open image size=6202304 dest=app0 @0x10000 partsize=6553600
+[74690]   Wait complete:  X3_DRF (1 ms)
+[74748]   Wait complete:  X3_DRF (1 ms)
+[74806]   Wait complete:  X3_DRF (1 ms)
+[74864]   Wait complete:  X3_DRF (1 ms)
+[74922]   Wait complete:  X3_DRF (1 ms)
+[74980]   Wait complete:  X3_DRF (1 ms)
+[75038]   Wait complete:  X3_DRF (1 ms)
+[75103]   Wait complete:  X3_DRF (1 ms)
+[75158]   Wait complete:  X3_DRF (1 ms)
+[75217]   Wait complete:  X3_DRF (1 ms)
+[75275]   Wait complete:  X3_DRF (1 ms)
+[75333]   Wait complete:  X3_DRF (1 ms)
+[75391]   Wait complete:  X3_DRF (1 ms)
+[75450]   Wait complete:  X3_DRF (1 ms)
+[75515]   Wait complete:  X3_DRF (1 ms)
+[75571]   Wait complete:  X3_DRF (1 ms)
+[75629]   Wait complete:  X3_DRF (1 ms)
+[75687]   Wait complete:  X3_DRF (1 ms)
+[75745]   Wait complete:  X3_DRF (1 ms)
+[75803]   Wait complete:  X3_DRF (1 ms)
+[75861]   Wait complete:  X3_DRF (1 ms)
+[75924]   Wait complete:  X3_DRF (2 ms)
+[75982]   Wait complete:  X3_DRF (1 ms)
+[76040]   Wait complete:  X3_DRF (1 ms)
+[76098]   Wait complete:  X3_DRF (1 ms)
+[76156]   Wait complete:  X3_DRF (1 ms)
+[76214]   Wait complete:  X3_DRF (1 ms)
+[76273]   Wait complete:  X3_DRF (1 ms)
+[76338]   Wait complete:  X3_DRF (1 ms)
+[76394]   Wait complete:  X3_DRF (1 ms)
+[76452]   Wait complete:  X3_DRF (1 ms)
+[76510]   Wait complete:  X3_DRF (1 ms)
+[76569]   Wait complete:  X3_DRF (1 ms)
+[76627]   Wait complete:  X3_DRF (1 ms)
+[76685]   Wait complete:  X3_DRF (1 ms)
+[76750]   Wait complete:  X3_DRF (1 ms)
+[76805]   Wait complete:  X3_DRF (1 ms)
+[76863]   Wait complete:  X3_DRF (1 ms)
+[76921]   Wait complete:  X3_DRF (1 ms)
+[76979]   Wait complete:  X3_DRF (1 ms)
+[77037]   Wait complete:  X3_DRF (1 ms)
+[77095]   Wait complete:  X3_DRF (1 ms)
+[77160]   Wait complete:  X3_DRF (1 ms)
+[77215]   Wait complete:  X3_DRF (1 ms)
+[77273]   Wait complete:  X3_DRF (1 ms)
+[77331]   Wait complete:  X3_DRF (1 ms)
+[77390]   Wait complete:  X3_DRF (1 ms)
+[77448]   Wait complete:  X3_DRF (1 ms)
+[77506]   Wait complete:  X3_DRF (1 ms)
+[77571]   Wait complete:  X3_DRF (1 ms)
+[77626]   Wait complete:  X3_DRF (1 ms)
+[77685]   Wait complete:  X3_DRF (1 ms)
+[77743]   Wait complete:  X3_DRF (1 ms)
+[77801]   Wait complete:  X3_DRF (1 ms)
+[77859]   Wait complete:  X3_DRF (1 ms)
+[77917]   Wait complete:  X3_DRF (1 ms)
+[77982]   Wait complete:  X3_DRF (1 ms)
+[78037]   Wait complete:  X3_DRF (1 ms)
+[78095]   Wait complete:  X3_DRF (1 ms)
+[78153]   Wait complete:  X3_DRF (1 ms)
+[78211]   Wait complete:  X3_DRF (1 ms)
+[78269]   Wait complete:  X3_DRF (1 ms)
+[78327]   Wait complete:  X3_DRF (1 ms)
+[78392]   Wait complete:  X3_DRF (1 ms)
+[78447]   Wait complete:  X3_DRF (1 ms)
+[78506]   Wait complete:  X3_DRF (1 ms)
+[78564]   Wait complete:  X3_DRF (1 ms)
+[78622]   Wait complete:  X3_DRF (1 ms)
+[78680]   Wait complete:  X3_DRF (1 ms)
+[78739]   Wait complete:  X3_DRF (1 ms)
+[78804]   Wait complete:  X3_DRF (1 ms)
+[78860]   Wait complete:  X3_DRF (1 ms)
+[78918]   Wait complete:  X3_DRF (1 ms)
+[78976]   Wait complete:  X3_DRF (1 ms)
+[79034]   Wait complete:  X3_DRF (1 ms)
+[79092]   Wait complete:  X3_DRF (1 ms)
+[79150]   Wait complete:  X3_DRF (1 ms)
+[79213]   Wait complete:  X3_DRF (2 ms)
+[79271]   Wait complete:  X3_DRF (1 ms)
+[79329]   Wait complete:  X3_DRF (1 ms)
+[79387]   Wait complete:  X3_DRF (1 ms)
+[79445]   Wait complete:  X3_DRF (1 ms)
+[79503]   Wait complete:  X3_DRF (1 ms)
+[79562]   Wait complete:  X3_DRF (1 ms)
+[79627]   Wait complete:  X3_DRF (1 ms)
+[79683]   Wait complete:  X3_DRF (1 ms)
+[79741]   Wait complete:  X3_DRF (1 ms)
+[79799]   Wait complete:  X3_DRF (1 ms)
+[79858]   Wait complete:  X3_DRF (1 ms)
+[79916]   Wait complete:  X3_DRF (1 ms)
+[79974]   Wait complete:  X3_DRF (1 ms)
+[80039]   Wait complete:  X3_DRF (1 ms)
+[80094]   Wait complete:  X3_DRF (1 ms)
+[80152]   Wait complete:  X3_DRF (1 ms)
+[80210]   Wait complete:  X3_DRF (1 ms)
+[80268]   Wait complete:  X3_DRF (1 ms)
+[80326]   Wait complete:  X3_DRF (1 ms)
+[80384]   Wait complete:  X3_DRF (1 ms)
+[80449]   Wait complete:  X3_DRF (1 ms)
+[80511]   Wait complete:  X3_DRF (1 ms)
+[80870] [INF] [BOOT] otadata: active slot=1 seq=2
+[80872] [INF] [BOOT] otadata: wrote slot=0 seq=3 crc=0xed4a5011 -> app0
+[80872] [INF] [FW] SD firmware update complete, restarting
+[80893]   Wait complete:  X3_DRF (1 ms)
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1010
+load:0x403cbf10,len:0x9f4
+load:0x403ce710,len:0x2ea4
+entry 0x403cbf10
+[4] [INF] [BOOT] Reset diagnostic: reset=3(SW) sleepWake=0(UNDEFINED)
+[4] [INF] [HW] Using cached device type: X3
+[4] [INF] [HW] Using cached EPD controller: UC8253
+[5] [INF] [GYR] SDK IMU initialized
+[5] [INF] [CLK] SDK RTC found[6] [INF] [MAIN] Hardware detect: X3
+[6] [INF] [BOOT] Post-GPIO diagnostic: device=X3 usb=0 silentReboot=0 silentTarget=0
+[6] [INF] [BOOT] Wake route: Other
+[6] [INF] [BOOT] Other wake route: continuing boot
+[16] [SD] SD card detected
+[140] [INF] [SD] Installed RTC-backed SD timestamp callback
+[144] [INF] [LANG] spiffs offset=0xc90000 size=0x100000
+[144] [INF] [HYPH] Mapped 0 packs (0 bytes)
+[144] [DICT] Failed to open file for reading: /.crosspoint/dictionary.bin
+[144] [INF] [MEM] Boot: heap free=204408 total=249128 min=185352 maxAlloc=114676
+[272]   Wait complete:  X3_PON (1 ms)
+[274]   Wait complete:  X3_DRF (2 ms)
+[481]   Wait complete:  X3_DRF (1 ms)
+[484] [INF] [INPUT] Button capture started: 2048-byte stack, 64 buffered frames
+[524]   Wait complete:  X3_DRF (1 ms)
+[528]   Wait complete:  X3_DRF (1 ms)
+[535]   Wait complete:  X3_DRF (1 ms)
+[10065] [INF] [MEM] Periodic: heap free=103928 total=249128 min=102720 maxAlloc=98292
+[20132] [INF] [MEM] Periodic: heap free=103928 total=249128 min=102720 maxAlloc=98292
+[30200] [INF] [MEM] Periodic: heap free=103928 total=249128 min=102720 maxAlloc=98292
