@@ -1,4 +1,4 @@
-# CrossInk Bangla | Native Bengali EPUB reading on Xteink X3
+# CrossInk Bangla Edition | Native Bengali EPUB reading on Xteink X3
 
 **Experimental CrossInk 2.1.0 patch for the ESP32-C3 • বাংলা বই • যুক্তাক্ষর • English menus**
 
