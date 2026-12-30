@@ -4,8 +4,6 @@
 
 Read ordinary Unicode Bengali EPUBs with correctly joined consonants, vowel signs, reph and mixed Bengali/English text. This AI-assisted community experiment uses the existing CrossInk shaping engine and adds a flash-backed layout source for the supplied Noto-based AksharBengali fonts.
 
-![Original and patched firmware in the X3 emulator at 14 pt](evidence/Bangla-X3-comparison.png)
-
 **Physical device status:** The project author, Supriyo Paul, reported that the previously delivered patched firmware works on his actual Xteink X3. This is one user-confirmed device result. The automated evidence below is from an X3 emulator.
 
 ## Get started
