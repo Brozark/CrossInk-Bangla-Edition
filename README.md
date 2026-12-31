@@ -8,14 +8,22 @@ Read ordinary Unicode Bengali EPUBs with correctly joined consonants, vowel sign
 
 **Physical device status:** The project author, Supriyo Paul, reported that the previously delivered patched firmware works on his actual Xteink X3. This is one user-confirmed device result. The automated evidence below is from an X3 emulator.
 
-## Get started
+## Download for Xteink X3
 
-1. Open this repository's **Releases** and get the public patch kit.
-2. Get the original X3/X4 application binary from [official CrossInk v2.1.0](https://github.com/uxjulia/CrossInk/releases/tag/v2.1.0). Keep it for rollback.
-3. Extract the kit and open `Patch-Firmware.html` in Chrome or Edge. The tool works locally, checks the original SHA-256 and generates the exact tested `firmware-Bangla.bin`. No compiler or device connection is required.
-4. Follow [installation and recovery](START-HERE.md) to copy the generated file and matching SD fonts, update an already-running CrossInk 2.1.0 X3, clear the reading cache and read the supplied test EPUB.
+Use **one** of these routes on an original X3 already running CrossInk 2.1.0. Both produce the same firmware and require the matching SD card fonts.
 
-The complete original and modified firmware images are deliberately omitted from public release assets pending a full linked-dependency source/licensing review. The patch kit makes the same bytes locally. See [redistribution audit](docs/REDISTRIBUTION.md).
+| Option | Downloads | What to do |
+|---|---|---|
+| **Ready to update** | [firmware-Bangla.bin](https://github.com/Brozark/CrossInk-Bangla-Edition/releases/download/v2.1.0-bangla.1/firmware-Bangla.bin) + [SD fonts and test book](https://github.com/Brozark/CrossInk-Bangla-Edition/releases/download/v2.1.0-bangla.1/AksharBengali-X3-SD.zip) | Extract the ZIP and put the downloaded `firmware-Bangla.bin` inside its `SD` folder. No patching needed. |
+| **Patch your own copy** | [Offline patch kit](https://github.com/Brozark/CrossInk-Bangla-Edition/releases/download/v2.1.0-bangla.1/CrossInk-Bangla-Edition-v2.1.0-bangla.1-Patch-Kit.zip) + [official CrossInk 2.1.0](https://github.com/uxjulia/CrossInk/releases/tag/v2.1.0) | Extract the kit. Open `Patch-Firmware.html` in Chrome or Edge and select `firmware-x3-x4-v2.1.0.bin`. Save the generated file in the kit’s `SD` folder. Fonts are included. |
+
+**Before updating**, back up the microSD card and keep the official CrossInk 2.1.0 app for rollback. Follow the [installation and recovery guide](https://github.com/Brozark/CrossInk-Bangla-Edition/blob/main/START-HERE.md). Copy the contents of `SD` to the card root. After updating, choose AksharBengali and clear the reading cache.
+
+Expected SHA-256 for either firmware file (6,268,192 bytes)
+
+`37620c84557b550c0ab76a6b6636f838878dce6674c3a996324c854619cf5ebe`
+
+[Release assets](https://github.com/Brozark/CrossInk-Bangla-Edition/releases/tag/v2.1.0-bangla.1) · [Source and dependency archives](https://github.com/Brozark/CrossInk-Bangla-Edition/releases/download/v2.1.0-bangla.1/CrossInk-Bangla-2.1.0-Sources.zip) · [Notices and open licensing questions](https://github.com/Brozark/CrossInk-Bangla-Edition/blob/main/docs/REDISTRIBUTION.md)
 
 ## What changed
 
